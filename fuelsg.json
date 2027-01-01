@@ -60,7 +60,7 @@
    "source": null
   },
   "Caltex": {
-   "asOf": "2026-12-31",
+   "asOf": "2027-01-01",
    "status": "live",
    "source": "https://www.caltex.com/sg/motorists/products-and-services/fuel-prices.html"
   },
@@ -71,7 +71,7 @@
   }
  },
  "asOf": "2026-11-16",
- "checked": "2026-12-31T06:40:45.546Z",
+ "checked": "2027-01-01T07:07:51.583Z",
  "live": true,
  "source": "brand websites"
 }
